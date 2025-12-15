@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Bora bill</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #1e1e2f, #2a2a40);
+      color: #fff;
+      min-height: 100vh;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      animation: slideDown 1s ease;
+    }
+
+    nav {
+      background: #181818;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #7aa2ff;
+      transform: scale(1.1);
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      animation: fadeUp 0.8s ease;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #7aa2ff;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      width: 100%;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: #7aa2ff;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #5a7cff;
+      transform: translateY(-3px);
+    }
+
+    /* RESPONSIVO PARA CELULAR */
+    @media (max-width: 600px) {
+      header {
+        font-size: 20px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      main {
+        padding: 20px 10px;
+      }
+
+      section {
+        padding: 15px;
+      }
+    }
+
+    /* ANIMAÇÕES */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Meu Projeto em HTML
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Bem-vindo</h2>
+      <p>Projeto responsivo com animações suaves, perfeito para celular e desktop.</p>
+      <a href="testar.html">
+        <button>Testar</button>
+      </a>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>Esse site se adapta automaticamente ao tamanho da tela.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Email: gabriellribeiro0102@email.com</p>
+      <p>Instagram: @ribeir.07</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 - Projeto HTML Responsivo
+  </footer>
+
+</body>
+</html>
+
